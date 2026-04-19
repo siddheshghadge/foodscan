@@ -1,0 +1,8 @@
+
+{
+  "name": "FoodScan",
+  "description": "Analyze packaged food products based on their ingredients to get a health rating and find better alternatives.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
